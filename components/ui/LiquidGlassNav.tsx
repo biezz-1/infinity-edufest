@@ -26,7 +26,7 @@ export default function LiquidGlassNav() {
         { label: "Timeline", href: "/timeline", icon: Clock },
         { label: "Location", href: "/location", icon: MapPin },
         { label: "Panitia", href: "/panitia", icon: Users },
-        { label: "About", href: "#", icon: Settings },
+        { label: "About", href: "/about", icon: Settings },
         { label: "More Info", href: "https://edufestbio.biezz.my.id", icon: InfoIcon },
     ];
 
